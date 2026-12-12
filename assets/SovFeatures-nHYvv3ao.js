@@ -1,1 +1,0 @@
-import{Lu as e}from"./index-UCUcp4JD.js";var t=[e.World4000],n=t[0],r=t.length<=8,i={enabled:!1};export{i,t as n,r,n as t};
