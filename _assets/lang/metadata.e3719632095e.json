@@ -1,0 +1,14 @@
+[
+  {
+    "code": "en",
+    "native": "English",
+    "en": "English",
+    "svg": "uk_us_flag"
+  },
+  {
+    "code": "fr",
+    "native": "Français",
+    "en": "French",
+    "svg": "fr"
+  }
+]
