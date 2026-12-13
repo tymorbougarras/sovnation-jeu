@@ -1,1 +1,0 @@
-import{Lu as e}from"./index-CKS0LGCP.js";var t=[e.World4000],n=t[0],r=t.length<=8,i={enabled:!1},a={enabled:!1};export{a,i,t as n,r,n as t};
