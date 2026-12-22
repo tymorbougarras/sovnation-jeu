@@ -1,0 +1,1 @@
+import{n as e}from"./SovRules-PQPcQUG2.js";var t=[e],n=t.length<=8,r={enabled:!1};export{n,r,t};
