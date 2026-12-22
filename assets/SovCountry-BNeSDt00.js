@@ -1,0 +1,1 @@
+function e(e){if(!e)return;if(e.startsWith(`country:`)){let t=e.slice(8);return t&&t!==`xx`?t:void 0}let t=/\/flags\/([a-zA-Z0-9_-]+)(?:\.[0-9a-f]{8,})?\.svg$/.exec(e);return t&&t[1]!==`xx`?t[1]:void 0}export{e as t};
