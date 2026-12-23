@@ -1,1 +1,0 @@
-import{rd as e}from"./index-BXkuUgMe.js";var t=e.World4000,n=125e3;export{t as n,n as t};

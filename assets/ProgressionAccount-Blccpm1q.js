@@ -1,0 +1,1 @@
+import{$a as e,Po as t,Wc as n,xs as r}from"./index-CQNKHKci.js";async function i(){if(!await t())return{kind:`signed_out`};let e=await n();return e===!1?{kind:`unknown`}:await a(e)?{kind:`signed_in`,me:e}:{kind:`signed_out`}}async function a(t){return e(t.user)?!0:r.isOnGamePortal()&&await r.getUserProfile()!==null}export{i as n,a as t};
